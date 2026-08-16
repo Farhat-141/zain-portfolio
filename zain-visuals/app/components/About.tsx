@@ -31,7 +31,7 @@ export default function About() {
           </a>
         </Reveal>
         <Reveal className="order-first md:order-last">
-          <div id="portrait" tag="Portrait — Studio" className="aspect-[4/5.1] rounded-sm" />
+          <div id="portrait" className="aspect-[4/5.1] rounded-sm" />
         </Reveal>
       </div>
     </section>

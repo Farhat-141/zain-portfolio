@@ -1,6 +1,13 @@
 import fs from "fs";
 import path from "path";
 
+export type PortfolioItem = {
+  id: string;
+  type: "photo";
+  src: string;
+  alt: string;
+};
+
 export async function getPortfolioItems(): Promise<PortfolioItem[]> {
   const dir = path.join(process.cwd(), "public/assets/photo");
 
