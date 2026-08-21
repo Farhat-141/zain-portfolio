@@ -5,8 +5,8 @@ import Image from "next/image";
 export default function Header() {
   const links = [
     { href: "#home", label: "Home" },
-    { href: "#services", label: "Services" },
     { href: "#work", label: "Gallery" },
+    { href: "#services", label: "Services" },
     { href: "#about", label: "About" },
   ];
 
