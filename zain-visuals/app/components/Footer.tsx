@@ -50,7 +50,7 @@ export default function Footer() {
               Contact
             </h5>
             <p className="mb-2.5 text-[13.5px] text-muted">hello@zainvisuals.com</p>
-            <p className="mb-2.5 text-[13.5px] text-muted">+234 812 000 0000</p>
+            <p className="mb-2.5 text-[13.5px] text-muted">+213796901535</p>
             <a
               href="#contact"
               className="mt-1.5 inline-block rounded-[3px] bg-gold px-[22px] py-3 text-[13px] font-bold text-[#181712] hover:bg-[#d9b45f]"
