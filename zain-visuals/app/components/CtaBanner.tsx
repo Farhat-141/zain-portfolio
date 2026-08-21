@@ -16,7 +16,7 @@ export default function CtaBanner() {
           with direction, purpose and real craft.
         </p>
         <a
-          href="whatsapp://send?phone=+213&text=Hi%20Zain,%20I%20would%20like%20to%20book%20a%20session."
+          href="whatsapp://send?phone=+213796901535&text=Hi%20Zain,%20I%20would%20like%20to%20book%20a%20session."
           className="inline-block rounded-[3px] bg-gold px-[22px] py-3 text-[13px] font-bold text-[#181712] hover:bg-[#d9b45f]"
         >
           Talk to Zain
